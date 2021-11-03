@@ -37,7 +37,7 @@ Experiments will be fed `raw_data` instead of peaks.
 ### Summery
 We went over a small sample of NMR resluts, how they are structured and what is their meaning. A demonstration took place showing (from start to finish) how T2 is calculated for canola oil. From the following discussion we agreed on our tasks for the next meeting:
 
-### Action Required
+### Future Tasks
 * Finishing logistics on setting up a server - 1TB
 * Starting new oxidation experiments for database - initial goal is 100 different samples (all with T1/T2/2D)
 * 
